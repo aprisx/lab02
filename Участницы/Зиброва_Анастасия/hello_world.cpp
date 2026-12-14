@@ -1,12 +1,13 @@
 #include <iostream>
 #include <string>
 
-using namespace std;
-
+// Read a complete name, including spaces, from standard input.
 int main() {
-    string name;
-    cout << "Name: ";
-    getline(cin, name);
-    cout << "Hello world from " << name << endl;
+    // std::getline supports names containing spaces.
+    std::string name;
+    std::cout << "Name: ";
+    std::getline(std::cin, name);
+    // Send greeting to standard output.
+    std::cout << "Hello world from " << name << '\n';
     return 0;
 }
