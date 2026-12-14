@@ -1,13 +1,13 @@
 #include <iostream>
 #include <string>
 
-// Read a complete name, including spaces, from standard input.
+// Read the user's full name from the terminal (main branch update).
 int main() {
     // std::getline supports names containing spaces.
     std::string name;
     std::cout << "Name: ";
     std::getline(std::cin, name);
-    // Send greeting to standard output.
+    // Print the greeting to standard output (main branch update).
     std::cout << "Hello world from " << name << '\n';
     return 0;
 }
